@@ -1,0 +1,37 @@
+body{
+    background-color: azure;
+}
+
+.contenedor{
+    width: 100%;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 2rem 2rem;
+    background-color: whitesmoke;
+    color: black;
+    border-radius: 10;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+
+}
+
+
+h1 {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 20;
+  font-style: normal;
+  color:black;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color:rgb(157, 192, 223); 
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+a.nav-link {
+  color: white;
+  font-weight: 500;
+}

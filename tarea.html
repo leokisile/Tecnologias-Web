@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="assests/css/estilo.css" />
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+
+                <!-- Logo / Marca -->
+                <a class="navbar-brand d-flex align-items-center" href="#">
+                    <img src="https://getbootstrap.com/docs/5.0/assets/brand/bootstrap-logo.svg" alt="Logo" width="30"
+                        height="24" class="me-2">
+                    Ejercicios
+                </a>
+
+                <!-- Botón responsive -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Links -->
+                <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+                    <ul class="navbar-nav mb-2 mb-lg-0">
+
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#par">Par o no</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#tabla">Tabla</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#producto">Producto</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#mayor">Mayor</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#suma">Suma Vec</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#media">Media</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#ordenados">Ordenados</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#textos">Textos</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="ejjs.html">Ejercicios</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Index</a>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <div class="par contenedor mt-5" id="par">
+        <div class="card-header">
+            <h1 class="card-title text-center">
+                ¿Es par?
+            </h1>
+        </div>
+
+        <div class="card-body text-primary text-center">
+            Identificar si el número es par o impar
+        </div>
+
+        <!-- Inputs -->
+        <div class="card-body text-center">
+            <input type="number" id="numeroPar" class="form-control w-25 mx-auto mb-3" placeholder="Ingresa un número">
+
+            <button class="btn btn-primary" onclick="verificarPar()">
+                Verificar
+            </button>
+        </div>
+
+        <!-- Resultado -->
+        <div class="card-body text-primary text-center">
+            <p id="resultadoPar"></p>
+        </div>
+
+    </div>
+
+    <div class="tabla contenedor mt-5" id="tabla">
+        <div class="card-header">
+            <h1 class="card-title text-center">
+                Tabla de multiplicar
+            </h1>
+        </div>
+
+        <div class="card-body text-primary text-center">
+            Imprimir la tabla de multiplicar del número ingresado
+        </div>
+
+        <!-- Inputs -->
+        <div class="card-body text-center">
+            <input type="number" id="numeroTabla" class="form-control w-25 mx-auto mb-3"
+                placeholder="Ingresa un número">
+
+            <button class="btn btn-primary" onclick="Tabla()">
+                Calcular
+            </button>
+        </div>
+
+        <!-- Resultado -->
+        <div class="card-body text-primary text-center">
+            <table class="table table-striped w-50 mx-auto">
+                <tbody id="resultadoTabla"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="producto contenedor mt-5" id="producto">
+        <div class="card-header">
+            <h1 class="card-title text-center">
+                Producto de dos números
+            </h1>
+        </div>
+
+        <div class="card-body text-primary text-center">
+            Producto de dos números mediante sumas sucesivas
+        </div>
+
+        <!-- Inputs -->
+        <div class="card-body text-center">
+            <input type="number" id="prod1" class="form-control w-25 mx-auto mb-3" placeholder="Ingresa un número">
+            <input type="number" id="prod2" class="form-control w-25 mx-auto mb-3" placeholder="Ingresa un número">
+
+            <button class="btn btn-primary" onclick="calcularProducto()">
+                Calcular
+            </button>
+        </div>
+
+        <!-- Resultado -->
+        <div class="card-body text-primary text-center">
+            <p id="resultadoProducto"></p>
+        </div>
+    </div>
+
+    <div class="mayor contenedor mt-5" id="mayor">
+        <div class="card-header">
+            <h1 class="card-title text-center">
+                Mayor de un array
+            </h1>
+        </div>
+
+        <div class="card-body text-primary text-center">
+            Indicar la posición del mayor número en un array
+        </div>
+
+        <!-- Inputs -->
+        <div class="card-body text-center">
+            <input type="text" id="arrayMay" class="form-control w-25 mx-auto mb-3" placeholder="3, 8, 1, 5">
+
+            <button class="btn btn-primary" onclick="Mayor()">
+                Calcular
+            </button>
+        </div>
+
+        <!-- Resultado -->
+        <div class="card-body text-primary text-center">
+            <p id="resultadoMayor"></p>
+        </div>
+    </div>
+
+    <div class="suma contenedor mt-5" id="suma">
+        <div class="card-header">
+            <h1 class="card-title text-center">
+                Suma de vectores
+            </h1>
+        </div>
+
+        <div class="card-body text-primary text-center">
+            Sumar dos vectores de la misma longitud
+        </div>
+
+        <!-- Inputs -->
+        <div class="card-body text-center">
+            <input type="text" id="suma1" class="form-control w-25 mx-auto mb-3" placeholder="3, 8, 1, 5">
+            <input type="text" id="suma2" class="form-control w-25 mx-auto mb-3" placeholder="3, 8, 1, 5">
+
+            <button class="btn btn-primary" onclick="sumarVectores()">
+                Sumar
+            </button>
+        </div>
+
+        <!-- Resultado -->
+        <div class="card-body text-primary text-center">
+            <p id="vecSum"></p>
+        </div>
+    </div>
+
+    <div class="media contenedor mt-5" id="media">
+        <div class="card-header">
+            <h1 class="card-title text-center">
+                Media de un array
+            </h1>
+        </div>
+
+        <div class="card-body text-primary text-center">
+            La media de un array de números
+        </div>
+
+        <!-- Inputs -->
+        <div class="card-body text-center">
+            <input type="text" id="arrayMed" class="form-control w-25 mx-auto mb-3" placeholder="3, 8, 1, 5">
+
+            <button class="btn btn-primary" onclick="calcularMedia()">
+                Calcular Media
+            </button>
+        </div>
+
+        <!-- Resultado -->
+        <div class="card-body text-primary text-center">
+            <p id="mediaCalc"></p>
+        </div>
+    </div>
+
+    <div class="ordenados contenedor mt-5" id="ordenados">
+        <div class="card-header">
+            <h1 class="card-title text-center">
+                Array ordenado
+            </h1>
+        </div>
+
+        <div class="card-body text-primary text-center">
+            Imprimir un array de números ordenados de menor a mayor
+        </div>
+
+        <!-- Inputs -->
+        <div class="card-body text-center">
+            <input type="text" id="arrayOrd" class="form-control w-25 mx-auto mb-3" placeholder="3, 8, 1, 5">
+
+            <button class="btn btn-primary" onclick="ordenarArray()">
+                Ordenar
+            </button>
+        </div>
+
+        <!-- Resultado -->
+        <div class="card-body text-primary text-center">
+            <p id="arrayOrdenado"></p>
+        </div>
+    </div>
+
+    <div class="textos contenedor mt-5" id="textos">
+        <div class="card-header">
+            <h1 class="card-title text-center">
+                Longitud, mayúscula y minúscula
+            </h1>
+        </div>
+
+        <div class="card-body text-primary text-center">
+            Visualizar la longitud de un texto, convertirlo a mayúscula y minúscula
+        </div>
+
+        <!-- Inputs -->
+        <div class="card-body text-center">
+            <textarea type="text" id="texto" class="form-control" placeholder="Ingresa un texto"></textarea>
+
+            <button class="btn btn-primary" onclick="procesarTexto()">
+                Procesar
+            </button>
+        </div>
+
+        <!-- Resultado -->
+        <div class="card-body text-primary text-center">
+            <p id="textoResultado"></p>
+        </div>
+    </div>
+
+
+    <script>
+
+        function verificarPar() {
+
+            let numero = document.getElementById("numeroPar").value;
+
+            numero = Number(numero);
+
+            if (numero % 2 === 0) {
+                document.getElementById("resultadoPar").innerText =
+                    "El número " + numero + " es PAR";
+            } else {
+                document.getElementById("resultadoPar").innerText =
+                    "El número " + numero + " es IMPAR";
+            }
+
+        }
+
+        function Tabla() {
+
+            let numero = Number(document.getElementById("numeroTabla").value);
+
+            let resultado = "";
+
+            for (let i = 1; i <= 10; i++) {
+
+                resultado += `
+        <tr>
+            <td>${numero}</td>
+            <td>x</td>
+            <td>${i}</td>
+            <td>=</td>
+            <td>${numero * i}</td>
+        </tr>
+        `;
+
+            }
+
+            document.getElementById("resultadoTabla").innerHTML = resultado;
+
+        }
+
+        function calcularProducto() {
+
+            let numero = document.getElementById("prod1").value;
+            let numero2 = document.getElementById("prod2").value;
+
+            let res = 0;
+
+            numero = Number(numero);
+            numero2 = Number(numero2);
+
+            for (let i = 1; i <= numero2; i++) {
+                res += numero;
+            }
+
+            document.getElementById("resultadoProducto").innerText =
+                "El producto de " + numero + " y " + numero2 + " es: " + res;
+
+        }
+
+        function Mayor() {
+
+            let texto = document.getElementById("arrayMay").value;
+            let arreglo = texto.split(",").map(Number);
+            console.log(arreglo);
+
+            let mayor = arreglo[0];
+            let posicion = 0;
+            for (let i = 1; i < arreglo.length; i++) {
+                if (arreglo[i] > mayor) {
+                    mayor = arreglo[i];
+                    posicion = i;
+                }
+            }
+
+            document.getElementById("resultadoMayor").innerText =
+                "El mayor de " + texto + " es: " + mayor + " y su posición es: " + posicion;
+
+        }
+
+        function sumarVectores() {
+
+            let texto1 = document.getElementById("suma1").value;
+            let arreglo1 = texto1.split(",").map(Number);
+            let texto2 = document.getElementById("suma2").value;
+            let arreglo2 = texto2.split(",").map(Number);
+
+            if (arreglo1.length !== arreglo2.length) {
+                document.getElementById("vecSum").innerText =
+                    "Los vectores deben tener la misma longitud";
+                return;
+            }
+
+            let arreglo3 = [];
+            for (let i = 0; i < arreglo1.length; i++) {
+                arreglo3.push(arreglo1[i] + arreglo2[i]);
+            }
+
+            document.getElementById("vecSum").innerText =
+                "La suma de los vectores es: " + arreglo3;
+        }
+
+        function calcularMedia() {
+
+            let texto = document.getElementById("arrayMed").value;
+            let arreglo = texto.split(",").map(Number);
+
+            let suma = 0;
+            for (let i = 0; i < arreglo.length; i++) {
+                suma += arreglo[i];
+            }
+            let media = suma / arreglo.length;
+
+            document.getElementById("mediaCalc").innerText =
+                "La media de " + texto + " es: " + media;
+        }
+
+        function ordenarArray() {
+
+            let texto = document.getElementById("arrayOrd").value;
+            let arreglo = texto.split(",").map(Number);
+
+            arreglo.sort(function (a, b) {
+                return a - b;
+            });
+
+            document.getElementById("arrayOrdenado").innerText =
+                "El array ordenado de " + texto + " es: " + arreglo;
+        }
+
+        function procesarTexto() {
+
+            let texto = document.getElementById("texto").value;
+
+            let longitud = texto.length;
+            let mayuscula = texto.toUpperCase();
+            let minuscula = texto.toLowerCase();
+            
+            document.getElementById("textoResultado").innerText =
+                "El texto ingresado es: " + texto + "\n" +
+                "Longitud: " + longitud + "\n" +
+                "Mayúscula: " + mayuscula + "\n" +
+                "Minúscula: " + minuscula;
+            
+        }
+
+    </script>
+</body>
+
+</html>
